@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796312914434,
+      "tag": "0000_sang_rahiyo_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796312963577,
+      "tag": "0001_media_read_signed_in",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796315144385,
+      "tag": "0002_post_likes_comments",
+      "breakpoints": true
+    }
+  ]
+}
